@@ -1,3 +1,5 @@
+# Revision: after viewing the render, removed the saucer-like shadow
+# under the loaf and lifted the string lights clear of the bread.
 """Loaf Achieved: a flour-dusted kitchen robot hoists its first sourdough.
 
 Drawn entirely with PIL shapes at 3x supersampling, then downscaled to
